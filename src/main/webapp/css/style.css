@@ -1,0 +1,72 @@
+/* Page base */
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Map background */
+#map {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+}
+
+/* Main UI card */
+.weather-container {
+    position: relative;
+    z-index: 5;
+    width: 360px;
+    margin: 90px auto;
+    padding: 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+button {
+    width: 95%;
+    padding: 10px;
+    background: #2196f3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1976d2;
+}
+
+/* Output */
+#output {
+    margin-top: 15px;
+}
+
+/* History table */
+table {
+    margin-top: 15px;
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 6px;
+    border: 1px solid #aaa;
+}
+
+th {
+    background: #f0f0f0;
+}

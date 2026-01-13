@@ -1,0 +1,20 @@
+# Java
+*.class
+*.log
+
+# Build folders
+build/
+target/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Environment
+.env
+
+# Tomcat / WAR
+*.war
